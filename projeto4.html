@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <link rel="stylesheet" href="projeto4.css">
+    <link rel="stylesheet" href="estilo.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Videos</title>
+</head>
+
+<body>
+
+    <section class="hero-section" id="hero">
+        <div class="video-background">
+            <video autoplay muted loop id="bgVideo">
+                <source src="https://cdn.pixabay.com/video/2018/11/16/19368-301525727_large.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="hero-content">
+            <h1>O Futuro começa agora.</h1>
+            <p>Transforme sua visão em realidade com nossas soluções inovadoras</p>
+            <a href="#videos" class="cta-button">Descubra Mais</a>
+        </div>
+    </section>
+
+    <section class="videos-section" id="videos">
+        <h2>Nossos Destaques</h2>
+        <div class="video-gallery">
+
+            <div class="video-frame" data-video-url="https://cdn.pixabay.com/video/2025/12/09/320769_large.mp4">
+                <img src="https://static.escolakids.uol.com.br/2024/04/1-imagem-de-uma-praia-tropical-no-oceano-nas-ilhas-maldivas.jpg"
+                    alt="">
+                <div class="overlay">Clique para assistir</div>
+            </div>
+
+            <div class="video-frame" data-video-url="https://cdn.pixabay.com/video/2025/11/28/318540_large.mp4">
+                <img src="https://static.escolakids.uol.com.br/2024/04/1-imagem-de-uma-praia-tropical-no-oceano-nas-ilhas-maldivas.jpg"
+                    alt="">
+                <div class="overlay">Clique para assistir</div>
+            </div>
+
+            <div class="video-frame" data-video-url="https://cdn.pixabay.com/video/2025/06/03/283533_large.mp4">
+                <img src="https://static.escolakids.uol.com.br/2024/04/1-imagem-de-uma-praia-tropical-no-oceano-nas-ilhas-maldivas.jpg"
+                    alt="">
+                <div class="overlay">Clique para assistir</div>
+            </div>
+        </div>
+
+        <section class="map-section" id="mapa">
+            <h2>Onde Estamos</h2>
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3658.369146536501!2d-46.65696980000003!3d-23.519221799999993!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce5809947642e5%3A0xffc4ba6dcbf0ab!2sF%C3%A1brica%20do%20Samba%20I!5e0!3m2!1spt-BR!2sbr!4v1765580957105!5m2!1spt-BR!2sbr"
+                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+            <div class="video-mar">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/0qEOlwW3MjU?si=19UzkFjY9cJkQaRS"
+                    title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </section>
+        <!-- Modal para Reprodução de Vídeo -->
+        <div id="videoModal" class="modal">
+            <div class="modal-content">
+                <span class="close-button">&times; </span>
+                <!-- O iframe do vídeo será injetado aqui pelo JavaScript -->
+                <iframe id="modalVideoFrame" width="100%" height="100%" src="" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <script src="script.js"></script>
+
+
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+</html>
